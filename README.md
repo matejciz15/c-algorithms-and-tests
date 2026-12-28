@@ -13,6 +13,9 @@ Sbírka menších cvičných programů v jazyce C11 zaměřených na:
 - `collect_evens_rec.c` – Rekurzivní sběr sudých čísel do dynamicky rozšiřitelného pole s testy přes `assert`.
 - `signal_block_parser.c` – Jednoduchý stavový automat pro vyhledávání souvislých bloků v řetězci včetně ošetření hraničního stavu na konci vstupu.
 - `string_queue_helpers.c` – Práce s polem řetězců přes dvojité ukazatele (`char **`), výstupní parametr funkce a bezpečné prohazování prvků.
+- `add_linked_list_numbers.c` – Sčítání nezáporných čísel uložených jako spojový seznam číslic s validací vstupu (zákaz úvodních nul a neplatných znaků) a testy přes `assert`.
+- `board_diagonal_moves.c` – Výpočet možných diagonálních tahů na 2D mřížce pomocí směrových vektorů (`dr`/`dc`) s validací souřadnic a kolizí.
+
 
 ## Kompilace a spuštění
 Programy jsou psané a testované s přísnými překladačovými přepínači a sanitizéry paměti:
