@@ -15,6 +15,10 @@ Sbírka menších cvičných programů v jazyce C11 zaměřených na:
 - `string_queue_helpers.c` – Práce s polem řetězců přes dvojité ukazatele (`char **`), výstupní parametr funkce a bezpečné prohazování prvků.
 - `add_linked_list_numbers.c` – Sčítání nezáporných čísel uložených jako spojový seznam číslic s validací vstupu (zákaz úvodních nul a neplatných znaků) a testy přes `assert`.
 - `board_diagonal_moves.c` – Výpočet možných diagonálních tahů na 2D mřížce pomocí směrových vektorů (`dr`/`dc`) s validací souřadnic a kolizí.
+- `bsearch_inventory.c` – Binární vyhledávání záznamů podle řetězcového klíče pomocí `bsearch`, bezpečné kopírování klíče a testy přes `assert`.
+- `partition_three_subsets.c` – Rozdělení množiny čísel na 3 stejně velké části pomocí rekurzivního backtrackingu s prořezáváním (pruning) a ošetřením symetrie.
+- `visit_tracker_range_queries.c` – Evidence návštěv a počítání unikátních prvků v zadaném intervalu pomocí triku s generačním čítačem (bez mazání pole před každým dotazem).
+- `case_insensitive_word_search.c` – Hledání celého slova bez ohledu na velikost písmen s bezpečným přetypováním pro `<ctype.h>` a testy přes `assert`.
 
 
 ## Kompilace a spuštění
